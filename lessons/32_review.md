@@ -73,3 +73,18 @@
 * Architectures
   * Table 6.1 
   * Table 20.1
+
+* Social issues
+* Environmental concerns
+
+* Papers
+  * AlphaGo
+    * Monte Carlo tree search
+    * Networks for move suggestion and board evaluation
+  * Transformer
+  * Protein folding
+  * Alignment
+    * Helpful, truthful, harmless
+    * Humans involved in training
+  * Reasoning
+    * Emergent behavior
